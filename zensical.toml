@@ -4,9 +4,9 @@ site_description = "A taxonomy of tabular dataset changes and their implications
 site_author = "Abelló, Gómez, López, Ayala"
 # TODO: replace GITHUB_USER / REPO with your GitHub user (or organisation) and repository name
 
-site_url = "https://mlstoolbox.github.io/mls_dsd_taxonomy/"
-repo_url = "https://github.com/MLSToolbox/mls_dsd_taxonomy"
-repo_name = "MLSToolbox/mls_dsd_taxonomy"
+site_url = "https://MLEvol.github.io/DSDTaxonomy/"
+repo_url = "https://github.com/MLEvol/DSDTaxonomy/"
+repo_name = "MLEvol/DSDTaxonomy"
 copyright = "Content licensed under CC BY 4.0"
 
 nav = [
