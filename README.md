@@ -1,6 +1,7 @@
 # Taxonomy of Dataset Differences for ML Pipeline Evolution
 
-Source of the website for the paper:
+Source of the first version of the website:
+
 Alberto Abelló, Cristina Gómez, Lidia López, and Claudia Ayala. “A Taxonomy of Dataset Changes for Supporting Machine Learning Pipeline Evolution.” PROFES 2026, Lecture Notes in Computer Science, vol. 17339, 2027. https://doi.org/10.1007/978-3-032-45954-1_32
 
 The taxonomy comprises five dimensions and fifteen elementary change categories. 
@@ -39,7 +40,7 @@ zensical serve          # http://localhost:8000
 1. Replace every `GITHUB_USER` with your user/organisation (`zensical.toml`, `CITATION.cff`, `docs/`).
 2. Push to the `main` branch.
 3. In the repository go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
-4. The workflow publishes the site at `https://mlstoolbox.github.io/mls_dsd_taxonomy/`.
+4. The workflow publishes the site at `[https://mlstoolbox.github.io/mls_dsd_taxonomy/](https://mlevol.github.io/DSDTaxonomy/)`.
 
 ## Evolving the taxonomy
 
